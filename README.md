@@ -16,6 +16,8 @@
 
 [![HTML](https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white)]() [![CSS](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)]() 
 
+[![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)]()
+
 ##
 <!-- 'link com os icons -> ttps://dev.to/envoy_/150-badges-for-github-pnk'  -->
 <div style="color: orange;"><font size="3"> 📈 Stats: </font></div>
