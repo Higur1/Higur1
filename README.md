@@ -82,7 +82,7 @@ Full simulation of the 2021 Campeonato Paulista group stage using pure T-SQL, no
 
 ## 📈 Stats
 
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=higur1&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higur1&layout=compact&langs_count=7&theme=vision-friendly-dark"/>
+<div align="center">
+  <img height="180em" src="https://stats-icons.vercel.app/api?username=higur1&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true&cache_seconds=86400"/>
+  <img height="180em" src="https://stats-icons.vercel.app/api/top-langs/?username=higur1&layout=compact&langs_count=7&theme=vision-friendly-dark&cache_seconds=86400"/>
 </div>
