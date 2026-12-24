@@ -1,4 +1,4 @@
-# Higor Amaral Hungria
+# Higor Hungria
 
 Backend developer focused on Java and Spring Boot, also working with TypeScript, Node.js and Angular. I build REST APIs and microservices with clean architecture, automated tests and CI.
 
