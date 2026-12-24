@@ -4,7 +4,7 @@ Backend developer focused on Java and Spring Boot, also working with TypeScript,
 
 São Paulo, Brazil · Systems Analysis and Development, FATEC Zona Leste (2024) · Open to work
 
-[LinkedIn](https://www.linkedin.com/in/higorhungria) · [higor.hungriadev@gmail.com](mailto:higor.hungriadev@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higorhungria) [![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=white)](mailto:higor.hungriadev@gmail.com)
 
 ## Featured projects
 
@@ -57,3 +57,10 @@ Stock management system built as final thesis project for a construction materia
 ![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
+
+## Stats
+
+<div align="center">
+  <img height="180em" src="https://stats-icons.vercel.app/api?username=higur1&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true&cache_seconds=86400"/>
+  <img height="180em" src="https://stats-icons.vercel.app/api/top-langs/?username=higur1&layout=compact&langs_count=7&theme=vision-friendly-dark&cache_seconds=86400"/>
+</div>
