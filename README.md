@@ -61,6 +61,6 @@ Stock management system built as final thesis project for a construction materia
 ## Stats
 
 <div align="center">
-  <img height="180em" src="https://stats-icons.vercel.app/api?username=higur1&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true&cache_seconds=86400"/>
+  <img height="180em" src="https://stats-icons.vercel.app/api?username=higur1&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&cache_seconds=86400"/>
   <img height="180em" src="https://stats-icons.vercel.app/api/top-langs/?username=higur1&layout=compact&langs_count=7&theme=vision-friendly-dark&cache_seconds=86400"/>
 </div>
